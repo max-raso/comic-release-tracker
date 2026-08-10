@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1001,
+    "series": {"name": "The Amazing Spider-Man", "volume": 6, "year": 2022},
+    "number": "10",
+    "title": "Hunted Again",
+    "publisher": {"name": "Marvel"},
+    "store_date": "T+7",
+    "cover_date": "T+7",
+    "image": "https://example.com/asm-10.jpg",
+    "resource_url": "https://metron.cloud/issue/asm-2022-10/",
+    "credits": [{"creator": "Zeb Wells"}, {"creator": "John Romita Jr."}]
+  },
+  {
+    "id": 1002,
+    "series": {"name": "The Amazing Spider-Man", "volume": 6, "year": 2022},
+    "number": "10.1",
+    "title": "Interlude",
+    "publisher": {"name": "Marvel"},
+    "store_date": "T+7",
+    "image": "https://example.com/asm-10-1.jpg"
+  },
+  {
+    "id": 1003,
+    "series": {"name": "The Amazing Spider-Man", "volume": 6, "year": 2022},
+    "number": "1",
+    "title": "Annual",
+    "format": "Annual",
+    "publisher": {"name": "Marvel"},
+    "store_date": "T+21",
+    "image": "https://example.com/asm-annual-1.jpg"
+  },
+  {
+    "id": 1004,
+    "series": {"name": "The Amazing Spider-Man", "volume": 6, "year": 2022},
+    "number": "11",
+    "publisher": {"name": "Marvel"},
+    "store_date": "T+14",
+    "image": "https://example.com/asm-11.jpg"
+  },
+  {
+    "id": 1005,
+    "series": {"name": "The Amazing Spider-Man", "volume": 6, "year": 2022},
+    "number": "11",
+    "format": "Variant",
+    "publisher": {"name": "Marvel"},
+    "store_date": "T+14",
+    "image": "https://example.com/asm-11-variant.jpg"
+  },
+  {
+    "id": 1006,
+    "series": {"name": "Immortal X-Men", "volume": 1, "year": 2022},
+    "number": "15",
+    "publisher": {"name": "Marvel"},
+    "store_date": "T+14",
+    "image": "https://example.com/ixm-15.jpg"
+  },
+  {
+    "id": 2001,
+    "series": {"name": "Batman", "volume": 3, "year": 2016},
+    "number": "150",
+    "publisher": {"name": "DC Comics"},
+    "store_date": "T+7",
+    "image": "https://example.com/batman-150.jpg",
+    "credits": [{"creator": "Chip Zdarsky"}]
+  },
+  {
+    "id": 2002,
+    "series": {"name": "Batman", "volume": 3, "year": 2016},
+    "number": "150",
+    "format": "2nd Printing",
+    "publisher": {"name": "DC Comics"},
+    "store_date": "T+10",
+    "image": "https://example.com/batman-150-2nd.jpg"
+  },
+  {
+    "id": 2003,
+    "series": {"name": "Batman", "volume": 3, "year": 2016},
+    "number": null,
+    "title": "The Court of Owls",
+    "format": "Trade Paperback",
+    "publisher": {"name": "DC Comics"},
+    "store_date": "T+7",
+    "image": "https://example.com/batman-tpb.jpg"
+  },
+  {
+    "id": 2004,
+    "series": {"name": "Batman", "volume": 2, "year": 2011},
+    "number": "100",
+    "publisher": {"name": "DC Comics"},
+    "store_date": "T+14",
+    "image": "https://example.com/batman-2011-100.jpg"
+  },
+  {
+    "id": 2005,
+    "series": {"name": "Detective Comics", "volume": 1, "year": 2016},
+    "number": "1085",
+    "publisher": {"name": "DC Comics"},
+    "store_date": "T+7",
+    "image": "https://example.com/detective-1085.jpg"
+  },
+  {
+    "id": 2006,
+    "series": {"name": "Absolute Batman", "volume": 1, "year": 2024},
+    "number": "5",
+    "publisher": {"name": "DC Comics"},
+    "store_date": "T+21",
+    "image": "https://example.com/absolute-batman-5.jpg"
+  },
+  {
+    "id": 2007,
+    "series": {"name": "Absolute Batman", "volume": 1, "year": 2024},
+    "number": "5",
+    "format": "Variant",
+    "publisher": {"name": "DC Comics"},
+    "store_date": "T+21",
+    "image": "https://example.com/absolute-batman-5-variant.jpg"
+  },
+  {
+    "id": 1007,
+    "series": {"name": "Wolverine", "volume": 7, "year": 2020},
+    "number": "50",
+    "publisher": {"name": "Marvel"},
+    "store_date": "T+7",
+    "image": "https://example.com/wolverine-50.jpg"
+  },
+  {
+    "id": 3001,
+    "series": {"name": "Saga", "volume": 1, "year": 2012},
+    "number": "70",
+    "publisher": {"name": "Image Comics"},
+    "store_date": "T+7",
+    "image": "https://example.com/saga-70.jpg"
+  },
+  {
+    "id": 9999,
+    "series": {"name": null, "volume": null, "year": null},
+    "number": "5",
+    "publisher": {"name": "Marvel"},
+    "store_date": "T+7"
+  }
+]

@@ -1,0 +1,55 @@
+# Tracked-series reading list.
+#
+# Copy this file to config/tracked_series.yaml and edit it. It contains no
+# secrets and is safe to commit to your own private repo.
+#
+# Fields per entry:
+#   publisher            Marvel Comics | DC Comics  (aliases like "marvel", "dc" are accepted)
+#   title                the series title as you think of it (used for matching)
+#   year                 volume start year — distinguishes relaunches sharing a title
+#   aliases              alternate spellings the sources might use
+#   include_annuals      also track Annual issues for this series (default false)
+#   include_specials     also track one-shots / specials (default false)
+#   consolidate_variants collapse variant covers into one release (default true)
+#   status               active | paused   (paused = keep config but stop tracking)
+#
+# NOTE: These are placeholder examples to demonstrate the shape and the tricky
+# cases (two volumes of one title, aliases, annuals, paused). Replace with your
+# own list.
+
+series:
+  - publisher: Marvel Comics
+    title: The Amazing Spider-Man
+    year: 2022
+    aliases: ["ASM", "Amazing Spider-Man"]
+    include_annuals: true
+    include_specials: false
+
+  # Same title, different volume/year — must stay distinct from the 2022 run.
+  - publisher: Marvel Comics
+    title: The Amazing Spider-Man
+    year: 2018
+    aliases: []
+    status: paused
+
+  - publisher: Marvel Comics
+    title: Immortal X-Men
+    year: 2022
+    include_specials: true
+
+  - publisher: DC Comics
+    title: Batman
+    year: 2016
+    aliases: ["Batman (Rebirth)"]
+    include_annuals: true
+
+  - publisher: DC Comics
+    title: Detective Comics
+    year: 2016
+    aliases: ["'Tec"]
+
+  # Demonstrates variant handling: keep every cover as its own row.
+  - publisher: DC Comics
+    title: Absolute Batman
+    year: 2024
+    consolidate_variants: false
